@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Interactive Components</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h2>JS Components</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">&#9776;</div>
+
+            <button id="themeBtn">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home">
+        <h1>JavaScript Interactive Components</h1>
+        <button id="openModal">Open Modal</button>
+    </section>
+
+    <!-- Counter -->
+    <section class="counter-section">
+        <div class="counter-box">
+            <h2 class="counter" data-target="100">0</h2>
+            <p>Projects</p>
+        </div>
+
+        <div class="counter-box">
+            <h2 class="counter" data-target="200">0</h2>
+            <p>Students</p>
+        </div>
+
+        <div class="counter-box">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Users</p>
+        </div>
+    </section>
+
+    <!-- Slider -->
+    <section id="gallery">
+        <h2>Image Slider</h2>
+
+        <div class="slider">
+            <img id="slide" src="https://picsum.photos/id/1015/700/350">
+
+            <div class="buttons">
+                <button id="prev">Prev</button>
+                <button id="next">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form -->
+    <section id="contact">
+        <h2>Contact Form</h2>
+
+        <form id="myForm">
+
+            <input type="text" id="name" placeholder="Name">
+            <small id="nameError"></small>
+
+            <input type="email" id="email" placeholder="Email">
+            <small id="emailError"></small>
+
+            <input type="text" id="phone" placeholder="Phone">
+            <small id="phoneError"></small>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span id="close">&times;</span>
+            <h2>Hello!</h2>
+            <p>This is a Modal Popup.</p>
+        </div>
+    </div>
+
+    <!-- Back To Top -->
+    <button id="topBtn">⬆</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
